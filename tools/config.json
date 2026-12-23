@@ -1,0 +1,33 @@
+{
+ "n": 3981,
+ "name": "Exchange Rate Scenarios",
+ "function": "local scenario simulator for currency & travel money with side-by-side comparison and charts",
+ "palette": "#7dd3fc",
+ "layout": "ledger",
+ "port": 39810,
+ "defaults": [
+  3000.0,
+  1000.0,
+  9.0,
+  1.0
+ ],
+ "result": [
+  15789.01,
+  15000.0,
+  789.01,
+  12.0
+ ],
+ "inputs": [
+  "Starting amount",
+  "Monthly contribution",
+  "Assumed annual rate (%)",
+  "Years in the scenario"
+ ],
+ "outputs": [
+  "Final amount in the scenario",
+  "Total contributed by you",
+  "Growth from the assumed rate",
+  "Months simulated"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 14 V96 H108 M24 78 #7dd3fc48 78 56 34 96 26\" fill=\"none\" stroke=\"#7dd3fc\" stroke-width=\"7\"/></svg>"
+}
